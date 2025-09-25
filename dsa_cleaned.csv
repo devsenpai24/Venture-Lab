@@ -1,0 +1,260 @@
+text,label,label_enc
+subarray with given sum,Easy,1
+missing number in array,Easy,1
+kadane s algorithm,Medium,3
+minimum number of jumps,Medium,3
+sort an array of 0s 1s and 2s,Easy,1
+leaders in an array,Easy,1
+majority element,Medium,3
+kth smallest element,Medium,3
+find duplicates in an array,Easy,1
+parenthesis checker,Easy,1
+minimize the heights ii,Medium,3
+equilibrium point,Easy,1
+check for bst,Easy,1
+count inversions,Medium,3
+left view of binary tree,Easy,1
+binary search,Basic,0
+remove loop in linked list,Medium,3
+second largest,Easy,1
+detect loop in linked list,Easy,1
+trapping rain water,Medium,3
+minimum platforms,Medium,3
+0 1 knapsack problem,Medium,3
+count pairs with given sum,Easy,1
+find missing and repeating,Medium,3
+nth node from end of linked li,Easy,1
+next greater element,Medium,3
+peak element,Easy,1
+detect cycle in an undirected,Medium,3
+common elements,Easy,1
+maximum product subarray,Medium,3
+detect cycle in a directed gra,Medium,3
+union of two arrays,Basic,0
+bfs of graph,Easy,1
+boundary traversal of binary t,Medium,3
+reverse array in groups,Basic,0
+reverse a string,Basic,0
+smallest positive missing numb,Medium,3
+check if two arrays are equal,Basic,0
+find triplets with zero sum,Medium,3
+palindrome string,Easy,1
+ncr,Medium,3
+finding middle element in a li,Easy,1
+check if linked list is palind,Medium,3
+power of 2,Basic,0
+longest palindrome in a string,Medium,3
+maximum of all subarrays of si,Medium,3
+reverse words in a given strin,Easy,1
+longest consecutive subsequenc,Medium,3
+reverse a linked list,Easy,1
+anagram,Easy,1
+search an element in an array,Basic,0
+longest increasing subsequence,Medium,3
+rotate array,Easy,1
+nth fibonacci number,Easy,1
+remove duplicate element from,Easy,1
+stock buy and sell,Medium,3
+longest common subsequence,Medium,3
+triplet sum in array,Medium,3
+check for balanced tree,Easy,1
+power of numbers,Medium,3
+diameter of a binary tree,Medium,3
+top view of binary tree,Medium,3
+largest subarray with 0 sum,Easy,1
+permutations of a given string,Medium,3
+intersection point in y shaped,Medium,3
+array subset of another array,Easy,1
+coin change,Medium,3
+cyclically rotate an array by,Basic,0
+spirally traversing a matrix,Medium,3
+get minimum element from stack,Medium,3
+sum of series,School,4
+height of binary tree,Easy,1
+row with max 1s,Medium,3
+rearrange array alternately,Medium,3
+merge without extra space,Hard,2
+find minimum and maximum eleme,Basic,0
+add two numbers represented by,Medium,3
+subarray with 0 sum,Easy,1
+rat in a maze problem i,Medium,3
+longest common prefix in an ar,Easy,1
+dfs of graph,Easy,1
+determine if two trees are ide,Easy,1
+remove duplicates from an unso,Easy,1
+chocolate distribution problem,Easy,1
+first and last occurrences of,Medium,3
+key pair,Easy,1
+validate an ip address,Medium,3
+find transition point,Easy,1
+maximum index,Medium,3
+the celebrity problem,Medium,3
+rotate a linked list,Medium,3
+largest element in array,Basic,0
+level order traversal in spira,Easy,1
+sum tree,Medium,3
+remove duplicate elements from,Easy,1
+multiply two strings,Medium,3
+first repeating element,Easy,1
+wave array,Easy,1
+bottom view of binary tree,Medium,3
+n meetings in one room,Easy,1
+perfect sum problem,Medium,3
+longest sub array with sum k,Medium,3
+non repeating character,Easy,1
+reverse a linked list in group,Medium,3
+maximize the cut segments,Medium,3
+k th element of two arrays,Medium,3
+count the triplets,Easy,1
+first non repeating character,Medium,3
+partition equal subset sum,Medium,3
+maximize sum arr i i of an a,Basic,0
+edit distance,Medium,3
+frequencies of limited range a,Easy,1
+delete a node in single linked,Easy,1
+floor in a sorted array,Easy,1
+longest common substring,Medium,3
+fractional knapsack,Medium,3
+product array puzzle,Easy,1
+search in a rotated array,Easy,1
+topological sort,Medium,3
+count ways to reach the n th s,Medium,3
+maximum path sum between 2 spe,Hard,2
+prime number,Basic,0
+add 1 to a number represented,Medium,3
+job sequencing problem,Medium,3
+quick sort,Medium,3
+linked list insertion,Basic,0
+number of occurrence,Easy,1
+print first n fibonacci number,Basic,0
+implement atoi,Medium,3
+stickler thief,Medium,3
+delete without head pointer,Easy,1
+minimum distance between two n,Easy,1
+square root of a number,Medium,3
+vertical traversal of binary t,Medium,3
+value equal to index value,School,4
+find pair given difference,Easy,1
+recursively remove all adjacen,Medium,3
+find the number of islands,Medium,3
+check if string is rotated by,Easy,1
+arithmetic number,Easy,1
+subset sum problem,Medium,3
+minimum cost of ropes,Easy,1
+stock span problem,Medium,3
+mirror tree,Easy,1
+allocate minimum number of pag,Hard,2
+searching an element in a sort,Basic,0
+level order traversal,Easy,1
+lowest common ancestor in a bi,Medium,3
+check if array is sorted,Easy,1
+intersection of two arrays,Easy,1
+right view of binary tree,Easy,1
+immediate smaller element,Basic,0
+first element to occur k times,Basic,0
+sum of array elements,School,4
+union of two sorted arrays,Easy,1
+maximum rectangular area in a,Hard,2
+number of coins,Medium,3
+given a linked list of 0s 1s,Easy,1
+pythagorean triplet,Medium,3
+circular tour,Medium,3
+implement strstr,Basic,0
+maximum sum increasing subsequ,Medium,3
+minimum swaps to sort,Medium,3
+alternate positive and negativ,Easy,1
+k largest elements,Medium,3
+print alternate elements of an,School,4
+rotation,Easy,1
+find all four sum numbers,Medium,3
+implement two stacks in an arr,Easy,1
+bubble sort,Easy,1
+find all pairs with a given su,Easy,1
+non repeating numbers,Medium,3
+count nodes of linked list,Basic,0
+implement stack using array,Basic,0
+bipartite graph,Medium,3
+lowest common ancestor in a bs,Easy,1
+preorder traversal,Basic,0
+construct tree from inorder,Medium,3
+inorder traversal,Basic,0
+merge sort,Medium,3
+merge two sorted linked lists,Medium,3
+check if circular linked list,Basic,0
+kth largest element in bst,Easy,1
+insert a node in a bst,Easy,1
+print 1 to n without loop,School,4
+print all nodes that don t hav,Easy,1
+count total set bits,Medium,3
+minimum element in bst,Basic,0
+minimum sum partition,Hard,2
+lru cache,Medium,3
+flattening a linked list,Medium,3
+delete nodes having greater va,Medium,3
+check if subtree,Medium,3
+stack using two queues,Easy,1
+total decoding messages,Medium,3
+longest k unique characters su,Medium,3
+egg dropping puzzle,Medium,3
+count palindromic subsequences,Medium,3
+number of 1 bits,Easy,1
+implementing dijkstra algorith,Medium,3
+three way partitioning,Easy,1
+palindromic array,School,4
+factorials of large numbers,Medium,3
+tower of hanoi,Medium,3
+first negative integer in ever,Easy,1
+move all zeroes to end of arra,Easy,1
+binary tree to dll,Hard,2
+isomorphic strings,Easy,1
+minimum swaps and k together,Medium,3
+queue using two stacks,Easy,1
+find length of loop,Easy,1
+longest repeating subsequence,Medium,3
+zigzag tree traversal,Easy,1
+element with left side smaller,Easy,1
+print the pattern set 1,School,4
+next permutation,Medium,3
+print linked list elements,Basic,0
+rotten oranges,Medium,3
+smallest window in a string co,Hard,2
+count squares,Basic,0
+friends pairing problem,Medium,3
+nth catalan number,Medium,3
+roman number to integer,Easy,1
+search in a matrix,Easy,1
+zero sum subarrays,Medium,3
+delete middle element of a sta,Easy,1
+largest number formed from an,Medium,3
+find first set bit,Easy,1
+implement queue using array,Basic,0
+valid substring,Medium,3
+print adjacency list,Easy,1
+check whether k th bit is set,Easy,1
+implement stack using linked l,Basic,0
+convert array into zig zag fas,Basic,0
+count digits,School,4
+max length chain,Medium,3
+insertion sort,Easy,1
+symmetric tree,Easy,1
+find median in a stream,Hard,2
+activity selection,Easy,1
+longest distinct characters in,Easy,1
+check if strings are rotations,Basic,0
+count distinct elements in eve,Easy,1
+floyd warshall,Medium,3
+bitonic point,Easy,1
+rearrange an array with o 1 e,Medium,3
+smallest subarray with sum gre,Easy,1
+heap sort,Medium,3
+stock buy and sell ii,Medium,3
+inorder successor in bst,Easy,1
+k th smallest element in bst,Medium,3
+factorial,Basic,0
+reverse level order traversal,Easy,1
+identical linked lists,Basic,0
+shortest source to destination,Medium,3
+largest bst,Medium,3
+delete a node from bst,Medium,3
+queue reversal,Basic,0
+check if tree is isomorphic,Medium,3
